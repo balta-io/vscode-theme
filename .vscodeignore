@@ -1,0 +1,8 @@
+.vscode/**
+.gitignore
+src/**
+scripts/**
+samples/**
+images/icon.svg
+CLAUDE.md
+**/*.vsix

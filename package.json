@@ -1,0 +1,46 @@
+{
+  "name": "balta-theme",
+  "displayName": "balta Theme",
+  "description": "Temas claro e escuro do balta para o VS Code, com base no design system da marca.",
+  "version": "0.1.0",
+  "publisher": "balta",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#121217",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "dark",
+    "light",
+    "balta",
+    "purple"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "balta Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/balta-dark-color-theme.json"
+      },
+      {
+        "label": "balta Light",
+        "uiTheme": "vs",
+        "path": "./themes/balta-light-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "icon": "rsvg-convert -w 128 -h 128 --keep-aspect-ratio images/icon.svg -o images/icon.png",
+    "package": "npm run build && npx @vscode/vsce package",
+    "publish": "npm run build && npx @vscode/vsce publish"
+  }
+}
