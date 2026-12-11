@@ -4,6 +4,15 @@
   "description": "Temas claro e escuro do balta para o VS Code, com base no design system da marca.",
   "version": "0.1.0",
   "publisher": "balta",
+  "license": "CC-BY-NC-ND-4.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/balta-io/vscode-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/balta-io/vscode-theme/issues"
+  },
+  "homepage": "https://github.com/balta-io/vscode-theme#readme",
   "icon": "images/icon.png",
   "galleryBanner": {
     "color": "#121217",

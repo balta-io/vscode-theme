@@ -45,3 +45,7 @@ npm run publish   # publica no Marketplace
 ```
 
 Para testar, abra a pasta no VS Code e pressione `F5`. Uma janela nova abre com os arquivos de `samples/`; escolha o tema por **Preferences: Color Theme**. Depois de mudar a paleta, rode `npm run build` e recarregue essa janela (`Developer: Reload Window`).
+
+## Licença
+
+[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.pt-br). Você pode instalar e usar o tema à vontade, inclusive no trabalho, e compartilhá-lo sem alterações e com o crédito ao balta. Não é permitido vendê-lo nem distribuir versões modificadas. Ajustes pessoais pelas configurações do VS Code (`workbench.colorCustomizations`) continuam livres. O nome e o logotipo do balta não fazem parte da licença. Texto completo em [LICENSE](LICENSE).
